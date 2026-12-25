@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="واجهة حجز مواعيد محلية ضمن مشروع دوري في مشروع دوري.">
+  <title>حجز موعد | دوري</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.rtl.min.css" rel="stylesheet" integrity="sha384-fFMX5LqaHoT6olm8r/JTe3Dg4+vFEFXrVlhIo8IGs96iA+JhgKLLYwY4y2fHeyMY" crossorigin="anonymous">
+  <link href="assets/css/styles.css" rel="stylesheet">
+  <link href="assets/css/app.css?v=20261209-3" rel="stylesheet">
+  <script src="assets/js/backend.js?v=20261209-4" defer></script>
+</head>
+<body data-app-page="booking">
+  <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+  <header class="app-header">
+    <div class="container-xxl app-header__inner">
+      <a class="brand" href="index.html" aria-label="دوري، الصفحة الرئيسية"><span class="brand__mark" aria-hidden="true">د</span><span class="brand__name">دوري</span></a>
+      <nav class="app-nav" aria-label="واجهات النموذج">
+        <a class="app-nav__link is-current" aria-current="page" href="booking.html">المراجع</a>
+        <a class="app-nav__link" href="staff.html">الموظف</a>
+        <a class="app-nav__link" href="admin.html">المدير</a>
+        <a class="app-nav__link" href="display.html" target="_blank" rel="noopener">الشاشة العامة</a>
+      </nav>
+    </div>
+  </header>
+  <main class="container-xxl app-main" id="main">
+    <div class="prototype-banner" role="note"><strong>نظام محلي</strong><span>يلزم تسجيل الدخول. بيانات الحجوزات تحفظ في قاعدة البيانات المحلية للمشروع.</span></div>
+    <section class="page-intro" aria-labelledby="page-title">
+      <div><p class="eyebrow">واجهة المراجع</p><h1 class="heading-3" id="page-title">احجز فترة متاحة</h1><p class="body-3">اختر خدمة ووقتاً متاحاً لتجربة مسار الحجز. الأسماء والأوقات والسعات المعروضة بيانات توضيحية.</p></div>
+      <div class="intro-mark" aria-hidden="true">01</div>
+    </section>
+
+    <div class="app-grid app-grid--booking">
+      <section class="panel booking-panel" aria-labelledby="booking-title">
+        <div class="panel-heading"><div><p class="eyebrow">موعد جديد</p><h2 class="heading-5" id="booking-title">بيانات الحجز</h2></div><span class="status-pill status-pill--info">بدون معلومات شخصية</span></div>
+        <form id="booking-form" novalidate>
+          <div class="form-grid">
+            <div class="field"><label for="service-select">الخدمة</label><select class="form-select" id="service-select" name="serviceId" required><option value="">اختر خدمة</option></select></div>
+            <div class="field"><label for="slot-select">الفترة</label><select class="form-select" id="slot-select" name="slotId" required disabled><option value="">اختر الخدمة أولاً</option></select></div>
+          </div>
+          <div class="form-hint" id="slot-hint">لا نطلب اسماً أو رقم هاتف في هذا النموذج.</div>
+          <div class="form-actions"><button class="button button--primary button-md" type="submit">تأكيد الحجز</button><button class="button button--outline button-md" type="reset">مسح الاختيار</button></div>
+          <div class="form-message" id="booking-message" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+
+      <aside class="side-note">
+        <div class="side-note__icon" aria-hidden="true">د</div>
+        <h2 class="heading-6">كيف ينتقل الحجز؟</h2>
+        <ol class="mini-steps"><li>يبدأ بحالة «محجوز».</li><li>يؤكد الموظف الحضور.</li><li>يُستدعى الدور ثم تبدأ الخدمة.</li><li>ينهي الموظف المعاملة.</li></ol>
+        <p class="caption-2">هذا الترتيب يحاكي الفكرة المقترحة، وقد يتغير بعد اعتماد إجراءات المركز.</p>
+      </aside>
+    </div>
+
+    <section class="section-block" aria-labelledby="my-bookings-title">
+      <div class="section-heading section-heading--split"><div><p class="eyebrow">حسابك</p><h2 class="heading-5" id="my-bookings-title">حجوزاتي</h2></div><span class="caption-2" id="booking-count">0 حجوزات</span></div>
+      <div class="booking-list" id="booking-list" aria-live="polite"></div>
+      <div class="empty-state" id="booking-empty"><span class="empty-state__mark" aria-hidden="true">—</span><h3 class="heading-6">لا توجد حجوزات بعد</h3><p class="body-6">تظهر هنا الحجوزات المرتبطة بحسابك.</p></div>
+    </section>
+  </main>
+  <footer class="app-footer"><div class="container-xxl"><span>دوري · نسخة تطوير محلية</span><span>الحجوزات مرتبطة بقاعدة البيانات المحلية</span></div></footer>
+</body>
+</html>

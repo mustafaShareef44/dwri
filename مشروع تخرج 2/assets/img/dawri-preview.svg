@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f5f8f7"/>
+  <rect x="0" y="0" width="22" height="900" fill="#167a62"/>
+  <circle cx="1260" cy="110" r="250" fill="#eaf4f0"/>
+  <text x="1440" y="240" text-anchor="end" font-family="Noto Sans Arabic, sans-serif" font-size="36" fill="#167a62">نموذج واجهات أولي</text>
+  <text x="1440" y="390" text-anchor="end" font-family="Noto Sans Arabic, sans-serif" font-size="88" font-weight="700" fill="#102a43">دوري</text>
+  <text x="1440" y="500" text-anchor="end" font-family="Noto Sans Arabic, sans-serif" font-size="48" fill="#334e5e">موعدك أوضح، ودورك أسهل متابعة</text>
+  <rect x="190" y="175" width="440" height="520" rx="36" fill="#102a43"/>
+  <rect x="230" y="275" width="360" height="310" rx="24" fill="#ffffff"/>
+  <text x="410" y="355" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="28" fill="#647984">الدور الجاري</text>
+  <text x="410" y="460" text-anchor="middle" font-family="Arial, sans-serif" font-size="78" font-weight="700" fill="#10634f">A-012</text>
+  <text x="410" y="530" text-anchor="middle" font-family="Noto Sans Arabic, sans-serif" font-size="24" fill="#334e5e">مثال توضيحي</text>
+</svg>
